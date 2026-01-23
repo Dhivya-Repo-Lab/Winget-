@@ -1,0 +1,16 @@
+# Created using wingetcreate 1.10.3.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+
+PackageIdentifier: Test.Zoom
+PackageVersion: 6.6.11
+MinimumOSVersion: "64"
+InstallerType: portable
+Scope: machine
+InstallerSwitches:
+  Silent: /S
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Dhivya-Repo-Lab/Winget-/releases/download/Zoom/ZoomInstaller.exe
+  InstallerSha256: 7EB91FC484AB27A8BC96FAE11E176D34EAC39DC619D485AF96346F390EE338BE
+ManifestType: installer
+ManifestVersion: 1.10.0

@@ -1,0 +1,13 @@
+# Created using wingetcreate 1.10.3.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+
+PackageIdentifier: Test.Zoom
+PackageVersion: 6.6.11
+PackageLocale: en-US
+Publisher: Zoom Communications, Inc.
+PackageName: Zoom Meetings
+License: NET
+Copyright: © Zoom Communications, Inc. All rights reserved.
+ShortDescription: Zoom Meetings Installer
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0
